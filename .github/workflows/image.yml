@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   image:
-    uses: marvinvr/workflows/.github/workflows/build-image.yml@main
+    uses: marvinvr/workflows/.github/workflows/build-image.yml@30509dc3f6c1b7fe9d3b7a164485172a85c8e403 # main
     with:
       app: ombi-mobile
       context: .
